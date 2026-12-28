@@ -19,13 +19,11 @@ Junior Data Scientist passionate about data-driven systems, web development, and
   <sub><b>Contributions</b></sub>
 </p>
 
+- [x.com](https://x.com/0xdonzdev/)
 
-
-Others :
 
 - [PyPi](https://pypi.org/user/0xdonzdev/)
 
-- [Medium](https://medium.com/@saadthelegend)
 
 
 ## Certifications

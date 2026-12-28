@@ -20,28 +20,12 @@ Junior Data Scientist passionate about data-driven systems, web development, and
 </p>
 
 
-## Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/saad-al-malki" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="https://www.x.com/0xdonzdev" target="_blank">
-    <img src="https://skillicons.dev/icons?i=twitter" alt="X" />
-  </a>
-  <a href="https://www.instagram.com/creator_sai711/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
-  </a>
-</p>
 
 Others :
 
 - [PyPi](https://pypi.org/user/0xdonzdev/)
 
 - [Medium](https://medium.com/@saadthelegend)
-
-- [Website](https://saadthelegend.netlify.app)
-
 
 
 ## Certifications

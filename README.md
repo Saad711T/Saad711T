@@ -5,15 +5,6 @@ Junior Data Scientist passionate about data-driven systems, web development, and
 <hr>
 
 <p align="center">
-  <a href="https://user-badge.committers.top/saudi_arabia/Saad711T">
-    <img src="https://user-badge.committers.top/saudi_arabia/Saad711T.svg" alt="Commits Badge" />
-  </a>
-  <a href="https://user-badge.committers.top/saudi_arabia_public/Saad711T">
-    <img src="https://user-badge.committers.top/saudi_arabia_public/Saad711T.svg" alt="Contributions Badge" />
-  </a>
-</p>
-
-<p align="center">
   <sub><b>Commits</b></sub>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <sub><b>Contributions</b></sub>

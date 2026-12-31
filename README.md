@@ -4,12 +4,6 @@ Junior Data Scientist passionate about data-driven systems, web development, and
 
 <hr>
 
-<p align="center">
-  <sub><b>Commits</b></sub>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <sub><b>Contributions</b></sub>
-</p>
-
 - [x.com](https://x.com/0xdonzdev/)
 
 
